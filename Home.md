@@ -61,14 +61,16 @@ child:setParent(rect)
 * getChildrenByType
 * getClickArea
 * getDragArea
+* getEnumerableType
 * getIndex
 * getInheritedBounds
 * getInheritedChildren
 * getInheritedChildrenByType
-* getObstructingElement
+* getObstructingChild
 * getParent
 * getParentBounds
 * getProperty
+* getRootElement
 * getType
 * isInheritedChild
 * isObstructed

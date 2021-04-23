@@ -22,26 +22,9 @@ child:setParent(rect)
 ```
 
 ### To-do (General)
-```
-- Animations
-- Themes (WIP)
-- SVG layer (https://github.com/multitheftauto/mtasa-blue/pull/2026)
-```
-
-### To-do (Classes)
-```
-- DxLabel
-- DxButton
-- DxEdit
-- DxCheckBox
-- DxSlider
-- DxRadio
-- DxGridList
-- DxProgressBar
-- DxTabPanel
-- DxTab
-- DxComboBox
-```
+* Animations
+* Themes (WIP)
+* SVG layer (https://github.com/multitheftauto/mtasa-blue/pull/2026)
 
 ### Class types
 * DxElement
@@ -50,3 +33,15 @@ child:setParent(rect)
 * DxScrollPane (WIP)
 * DxWindow (WIP)
 
+### To-do (Classes)
+* DxLabel
+* DxButton
+* DxEdit
+* DxCheckBox
+* DxSlider
+* DxRadio
+* DxGridList
+* DxProgressBar
+* DxTabPanel
+* DxTab
+* DxComboBox

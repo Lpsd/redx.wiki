@@ -1,3 +1,3 @@
-* #### [Releases](#Releases)
-* #### [Element types](#element-types)
-* #### [Base class methods](#base-class-dxelement-methods)
+* ### [Releases](#Releases)
+* ### [Element types](#element-types)
+* ### [Base class methods](#base-class-dxelement-methods)

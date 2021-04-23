@@ -24,13 +24,12 @@ child:setParent(rect)
 ### To-do (General)
 ```
 - Animations
-- Themes
+- Themes (WIP)
 - SVG layer (https://github.com/multitheftauto/mtasa-blue/pull/2026)
 ```
 
 ### To-do (Classes)
 ```
-- DxWindow
 - DxLabel
 - DxButton
 - DxEdit
@@ -44,45 +43,10 @@ child:setParent(rect)
 - DxComboBox
 ```
 
-### Element types
+### Class types
+* DxElement
 * DxRect
-* DxScrollBar
-* DxScrollPane
+* DxScrollBar (WIP)
+* DxScrollPane (WIP)
+* DxWindow (WIP)
 
-### Base class (DxElement) methods
-* addEventHandler
-* addPropertyListener
-* addRenderFunction
-* bringToFront
-* getAbsoluteClickArea
-* getAbsoluteDragArea
-* getBounds
-* getChildren
-* getChildrenByType
-* getClickArea
-* getDragArea
-* getEnumerableType
-* getIndex
-* getInheritedBounds
-* getInheritedChildren
-* getInheritedChildrenByType
-* getObstructingChild
-* getParent
-* getParentBounds
-* getProperty
-* getRootElement
-* getType
-* isInheritedChild
-* isObstructed
-* isRoot
-* removeEventHandler
-* removePropertyListener
-* removeRenderFunction
-* sendToBack
-* setClickArea
-* setColor
-* setDragArea
-* setParent
-* setPosition
-* setProperty
-* setSize

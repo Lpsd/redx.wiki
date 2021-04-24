@@ -1,5 +1,6 @@
 [[ Home ]]  
 [[ Getting Started ]]  
+[[ Examples ]]  
 
 **API**  
 [[ Functions ]]  
@@ -8,7 +9,7 @@
 [[ Styles ]]  
 [[ Managers ]]  
 
-**Element Types**  
+**Classes**  
 [[ DxElement ]]  
 [[ DxRect ]]  
 [[ DxScrollBar ]]  

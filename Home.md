@@ -26,13 +26,6 @@ child:setParent(rect)
 * Themes (WIP)
 * SVG layer (https://github.com/multitheftauto/mtasa-blue/pull/2026)
 
-### Class types
-* DxElement
-* DxRect
-* DxScrollBar (WIP)
-* DxScrollPane (WIP)
-* DxWindow (WIP)
-
 ### To-do (Classes)
 * DxLabel
 * DxButton

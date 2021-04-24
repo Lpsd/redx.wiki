@@ -2,9 +2,10 @@
 [[ Getting Started ]]  
 [[ Examples ]]  
 
-**API**  
+**Reference & API**  
 [[ Functions ]]  
 [[ Properties ]]  
+[[ Property Listeners ]]   
 [[ Events ]]  
 [[ Styles ]]  
 [[ Managers ]]  
